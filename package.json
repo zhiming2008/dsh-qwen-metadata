@@ -1,0 +1,45 @@
+{
+	"name": "dsh-qwen-metadata",
+	"version": "0.1.0",
+	"private": true,
+	"type": "module",
+	"description": "Qianwen (千问) developer-platform model metadata for DSH: context window, output cap, vision and reasoning from the platform's own listing, applied only to Qianwen routes.",
+	"license": "MIT",
+	"main": "./index.js",
+	"exports": {
+		".": "./index.js",
+		"./locale/*.json": "./locale/*.json",
+		"./icon": "./icon.svg",
+		"./package.json": "./package.json"
+	},
+	"engines": {
+		"dsh": "^0.3.0-rc.1"
+	},
+	"files": [
+		"index.js",
+		"cordis.patch.yml",
+		"catalog/qianwen-platform.json",
+		"scripts/build-catalog.mjs",
+		"scripts/qwen_models.py",
+		"locale/*.json",
+		"docs",
+		"icon.svg",
+		"README.md"
+	],
+	"dsh": {
+		"bundle": {
+			"patch": "./cordis.patch.yml"
+		}
+	},
+	"keywords": [
+		"dsh",
+		"dsh-plugin",
+		"deepseek-harness",
+		"qianwen",
+		"qwen",
+		"model-metadata",
+		"context-window",
+		"vision",
+		"reasoning"
+	]
+}

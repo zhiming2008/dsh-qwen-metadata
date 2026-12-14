@@ -1,0 +1,7 @@
+{
+	"meta": {
+		"title": "Qianwen model metadata",
+		"description": "Gives the models you declare on a Qianwen gateway the platform's own context window, output cap, vision and reasoning — the platform's numbers, and only on Qianwen routes.",
+		"detail": "docs/DETAIL.md"
+	}
+}

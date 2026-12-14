@@ -1,0 +1,10 @@
+# This bundle's patch: one row, no configuration required.
+#
+# Optional config on that row (see docs/DETAIL.md):
+#   routes          extra provider route names treated as Qianwen gateways
+#   catalogPath     another copy of the pinned platform listing
+#   probe           false drops the read-only diagnostic HTTP route
+#   diagnosticPath  write what DSH resolves for the declared Qianwen models
+- insert:
+    - id: dsh-qwen-metadata
+      name: dsh-qwen-metadata
