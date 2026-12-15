@@ -1,7 +1,6 @@
 {
 	"meta": {
 		"title": "Qianwen provider and accounts",
-		"description": "Adds Qianwen's pay-as-you-go API as a preset provider (endpoint and models already filled in — only the API key is needed), gives its models the platform's own context window, output cap, vision and reasoning, and lets you save several API keys and switch the active one from Settings.",
-		"detail": "docs/DETAIL.md"
+		"description": "Adds Qianwen's pay-as-you-go API as a preset provider in Settings → Models (endpoint and models already filled in — only the API key is needed), gives its models the platform's own context window, output cap, vision and reasoning, and lets you save several API keys and switch the active one in Settings → Qianwen accounts."
 	}
 }

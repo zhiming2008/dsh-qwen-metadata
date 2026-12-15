@@ -14,14 +14,34 @@
 
 ---
 
-## 安装（三步）
+## 安装
+
+### 方式一：直接在 DSH 里填仓库地址（推荐）
+
+打开 DSH → **插件 / Plugins** → **Add plugin**（添加插件），填入：
+
+```text
+https://github.com/zhiming2008/dsh-qwen-metadata
+```
+
+看到 `dsh-qwen-metadata` 一行是启用状态后，**刷新页面**；桌面版**完全退出再打开**一次最稳。不需要下载压缩包。
+
+Git 安装会记录仓库地址，并按安装时的提交保存；仓库后续更新后，卸载再重新安装即可获取最新版。
+
+命令行等价（`<profile>` 换成 `web` 或 `desktop`）：
+
+```sh
+dsh plugin --profile <profile> add https://github.com/zhiming2008/dsh-qwen-metadata
+```
+
+### 方式二：本地目录或压缩包
 
 1. **解压到一个固定目录**，例如 `D:\plugins\dsh-qwen-metadata`。
    别放临时目录或下载目录——DSH 记的是这个路径，删了插件就没了。
 2. 打开 DSH → **插件 / Plugins** → **Add plugin**（添加插件）→ 选中刚解压的 `dsh-qwen-metadata` 目录。
 3. 看到 `dsh-qwen-metadata` 一行是启用状态后，**刷新页面**；桌面版**完全退出再打开**一次最稳。
 
-命令行等价（`<profile>` 换成 `web` 或 `desktop`）：
+命令行等价：
 
 ```sh
 dsh plugin --profile <profile> add <解压目录>
@@ -68,7 +88,8 @@ dsh plugin --profile <profile> add <解压目录>
 
 ## 更新
 
-解压新版**覆盖同一个目录**，然后在插件页把这一行关一次再打开（或重启 DSH）。目录别换，换了会装成两份。
+- **Git 安装**：在插件页卸载后，用同一仓库地址重新安装，DSH 会按最新提交安装。
+- **本地目录安装**：解压新版**覆盖同一个目录**，然后在插件页把这一行关一次再打开（或重启 DSH）。目录别换，换了会装成两份。
 
 ## 卸载
 
@@ -96,4 +117,4 @@ node scripts/build-catalog.mjs qianwenai_models.json catalog/qianwen-platform.js
 - **请求能否成功**还取决于网关本身（额度、模型名、参数支持）；插件只管元数据和 Key 切换。
 - **只管理一个凭据引用**：默认是 `QWEN_API_KEY`（也就是预设行用的引用）。如果你的路由自己改成了别的 `apiKeyEnv`，把插件行的 `apiKeyRef` 也改成同一个名字。
 
-完整说明（配置项、验证方法、实现细节）见 **[docs/DETAIL.md](docs/DETAIL.md)**。
+完整配置、验证方法和实现细节见 GitHub 上的 **[docs/DETAIL.md](https://github.com/zhiming2008/dsh-qwen-metadata/blob/main/docs/DETAIL.md)**。

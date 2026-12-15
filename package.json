@@ -5,6 +5,14 @@
 	"type": "module",
 	"description": "Qianwen (千问) developer-platform provider preset and model metadata for DSH: a pay-as-you-go preset route with the platform's own context window, output cap, vision and reasoning, plus multi-account API key switching.",
 	"license": "MIT",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/zhiming2008/dsh-qwen-metadata.git"
+	},
+	"homepage": "https://github.com/zhiming2008/dsh-qwen-metadata#readme",
+	"bugs": {
+		"url": "https://github.com/zhiming2008/dsh-qwen-metadata/issues"
+	},
 	"main": "./index.js",
 	"exports": {
 		".": "./index.js",
