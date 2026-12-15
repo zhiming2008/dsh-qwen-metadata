@@ -27,6 +27,7 @@ import { createRequire } from "node:module";
 import { homedir } from "node:os";
 import { dirname, isAbsolute, join, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
+import { installQwenKeyRoutes } from "./lib/qwen-keys.js";
 
 export const name = "dsh-qwen-metadata";
 
@@ -591,6 +592,11 @@ function writeDiagnostic(path, llm, layers, declarations, adapter, logger) {
  */
 export async function apply(ctx, config = {}) {
 	const logger = ctx?.logger;
+	/*
+	 * The multiple-account page does not depend on the model catalog, so register it
+	 * before any catalog failure can stop activation.
+	 */
+	installQwenKeyRoutes(ctx, config, logger);
 	const catalogPath = typeof config.catalogPath === "string" && config.catalogPath.length > 0 ? (isAbsolute(config.catalogPath) ? config.catalogPath : resolve(config.catalogPath)) : BUNDLED;
 	let catalog;
 	try {

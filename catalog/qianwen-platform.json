@@ -8,10 +8,10 @@
 			"GetModelSeriesFilter"
 		],
 		"auth": "none (public model-listing endpoint)",
-		"fetchedAt": "2026-12-14T17:53:49+0800",
+		"fetchedAt": "2026-12-15T11:11:26+0800",
 		"note": "Rows are verbatim from the platform listing. Vision is the union of the row's input modalities and its capability codes, because TaskTypeV2 alone omits pixels on models that do take them."
 	},
-	"count": 97,
+	"count": 98,
 	"models": [
 		{
 			"id": "antdigital/Ling-3.1-flash",
@@ -55,7 +55,8 @@
 			"name": "DeepSeek-V4-Flash-0731",
 			"provider": "deepseek",
 			"input": [
-				"text"
+				"text",
+				"image"
 			],
 			"reasoning": true,
 			"contextWindow": 1000000,
@@ -66,7 +67,8 @@
 			"name": "DeepSeek-V4-Pro",
 			"provider": "deepseek",
 			"input": [
-				"text"
+				"text",
+				"image"
 			],
 			"reasoning": true,
 			"contextWindow": 1000000,
@@ -77,7 +79,8 @@
 			"name": "DeepSeek-V4-Pro-0813",
 			"provider": "deepseek",
 			"input": [
-				"text"
+				"text",
+				"image"
 			],
 			"reasoning": true,
 			"contextWindow": 1000000,
@@ -98,6 +101,18 @@
 		{
 			"id": "deepseek-v4.1-flash-1017",
 			"name": "DeepSeek-V4.1-Flash-1017",
+			"provider": "deepseek",
+			"input": [
+				"text",
+				"image"
+			],
+			"reasoning": true,
+			"contextWindow": 1000000,
+			"maxTokens": 393216
+		},
+		{
+			"id": "deepseek-v4.1-flash-1214",
+			"name": "DeepSeek-V4.1-Flash-1214",
 			"provider": "deepseek",
 			"input": [
 				"text",

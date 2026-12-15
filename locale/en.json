@@ -1,7 +1,7 @@
 {
 	"meta": {
-		"title": "Qianwen model metadata",
-		"description": "Gives the models you declare on a Qianwen gateway the platform's own context window, output cap, vision and reasoning — the platform's numbers, and only on Qianwen routes.",
+		"title": "Qianwen provider and accounts",
+		"description": "Adds Qianwen's pay-as-you-go API as a preset provider (endpoint and models already filled in — only the API key is needed), gives its models the platform's own context window, output cap, vision and reasoning, and lets you save several API keys and switch the active one from Settings.",
 		"detail": "docs/DETAIL.md"
 	}
 }
